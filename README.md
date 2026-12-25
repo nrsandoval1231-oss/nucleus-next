@@ -19,9 +19,9 @@ The product specification is in [`docs/PRD.md`](docs/PRD.md). This README is an 
 
 ## Time Architect UI exploration
 
-**Time Architect / The Living Present** is the owner-selected exploratory interaction direction, governed by [§11.1 of the canonical PRD](docs/PRD.md). It is not a replacement for the required portfolio, evidence, vision, memory, and verification capabilities.
+**Time Architect / The Living Present** is the owner-selected exploratory interaction direction, described in [§11.1 of the proposed PRD](docs/PRD.md#111-time-architect--living-present--exploratory-ui-direction). It is not a replacement for the required portfolio, evidence, vision, memory, and verification capabilities.
 
-An isolated mobile-first concept lives on [draft PR #4](https://github.com/nrsandoval1231-oss/nucleus-next/pull/4) under `experiments/time-architect/`. It uses illustrative data, not live GitHub state, and any isolated preview requires separate hosting review. Production follows the topology in PRD section 12. The core implementation must follow the PRD's dependency order and hosting architecture. Do not merge the concept as a production feature or claim release readiness based on the prototype.
+An isolated mobile-first concept lives on [draft PR #4](https://github.com/nrsandoval1231-oss/nucleus-next/pull/4) under `experiments/time-architect/`. The prototype uses illustrative data. The proposed PRD describes isolated preview hosting separately from production in §12.
 
 ## Planned lean monorepo
 
