@@ -9,6 +9,10 @@ Build Nucleus Next as a focused GitHub portfolio intelligence and persistent pro
 - Owner-approved vision and decisions cannot be silently overwritten by inferred information.
 - `README.md` provides orientation only.
 
+## Time Architect exploration
+
+The [proposed PRD section](docs/PRD.md#111-time-architect--living-present--exploratory-ui-direction) describes the selected concept and its suggested interaction patterns. Keep the pending specification and illustrative prototype distinct from approved requirements and verified product behavior.
+
 ## Engineering constraints
 - Use deterministic code for ingestion, state, and rules; Jev and generative models are optional.
 - Keep GitHub access read-only until explicit product authorization changes that boundary.
