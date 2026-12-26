@@ -42,3 +42,9 @@ Directories are created when real implementation files are added. Do not add pla
 - Prefer small, independently testable modules over speculative abstractions.
 - Keep documentation canonical and minimal.
 - Never infer product completion from commit activity alone.
+
+## Builder handoff
+
+[STATE.md](STATE.md) · [MISSION.md](MISSION.md) · [AGENTS.md](AGENTS.md) · [CLAUDE.md](CLAUDE.md)
+
+[PRD.md](docs/PRD.md) · [AGENTS.md](AGENTS.md)
