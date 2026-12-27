@@ -15,7 +15,13 @@ Nucleus Next is a GitHub portfolio intelligence and persistent engineering memor
 
 ## Canonical specification
 
-The implementation-ready product specification will live at [`docs/PRD.md`](docs/PRD.md) once authored and reviewed. This README is an orientation, not a competing specification.
+The [proposed product specification](docs/PRD.md) awaits owner approval. This README is an orientation, not a competing specification.
+
+## Time Architect UI exploration
+
+**Time Architect / The Living Present** is the owner-selected exploratory interaction direction, described in [§11.1 of the proposed PRD](docs/PRD.md#111-time-architect--living-present--exploratory-ui-direction). It is not a replacement for the required portfolio, evidence, vision, memory, and verification capabilities.
+
+An isolated mobile-first concept lives on [draft PR #4](https://github.com/nrsandoval1231-oss/nucleus-next/pull/4) under `experiments/time-architect/`. The prototype uses illustrative data. The proposal describes isolated preview hosting in §11.1 and production in §12.
 
 ## Planned lean monorepo
 
@@ -36,3 +42,9 @@ Directories are created when real implementation files are added. Do not add pla
 - Prefer small, independently testable modules over speculative abstractions.
 - Keep documentation canonical and minimal.
 - Never infer product completion from commit activity alone.
+
+## Builder handoff
+
+[STATE.md](STATE.md) · [MISSION.md](MISSION.md) · [AGENTS.md](AGENTS.md) · [CLAUDE.md](CLAUDE.md)
+
+[PRD.md](docs/PRD.md) · [AGENTS.md](AGENTS.md)
