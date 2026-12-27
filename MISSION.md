@@ -1,11 +1,5 @@
-# nucleus-next mission
+# Nucleus Next mission
 
-Preserve approved product direction and connect portfolio progress to GitHub evidence.
+Connect GitHub portfolio evidence to owner-controlled project vision, temporal memory and repository hygiene so the owner can recover trustworthy engineering context.
 
-## Scope and acceptance
-
-For acceptance, apply the constraint in [AGENTS.md](AGENTS.md). Use the [project overview](README.md) and the following references to assess proposed changes.
-
-[PRD.md](docs/PRD.md) · [AGENTS.md](AGENTS.md)
-
-This handoff authorizes documentation only. Product implementation, spending, live data access and releases require separate owner authorization. See [current evidence](STATE.md) and [verification instructions](AGENTS.md).
+The [proposed PRD](docs/PRD.md) defines the intended product pending owner approval. Use the [README](README.md) for orientation and [AGENTS.md](AGENTS.md) for authority boundaries. Keep GitHub access read-only, deterministic reasoning available without models, and dynamic memory centrally managed. Legacy Nucleus code, deployment and repository mutations require separate approval.
