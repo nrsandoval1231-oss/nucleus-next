@@ -1,5 +1,7 @@
 # Agent Instructions
 
+When stuck, uncertain, or recovering from context loss, reread the canonical PRD (or the governing mission or specification if no PRD exists), confirm the intended outcome and acceptance criteria, then continue within the approved scope.
+
 ## Mission
 Build Nucleus Next as a focused GitHub portfolio intelligence and persistent project memory system. Preserve owner-approved vision, verify progress, and keep repositories lean.
 
